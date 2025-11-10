@@ -9,3 +9,7 @@ public class Manager extends Employee {
         System.out.println("Руководитель:" + name ); //Класс который выводит информацию о работе сотрудника
     } //Переопределение метода из Employee.
 } //Класс Manager, который наследуется от Employee
+
+
+
+// Внес изменения закоммитил и смерджил
